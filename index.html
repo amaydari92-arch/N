@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Мой ассистент</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="phone">
+    <header class="header">
+      <button class="icon-btn" aria-label="Назад">←</button>
+      <div class="header-right">
+        <button class="icon-btn" aria-label="Меню">•••</button>
+        <div class="avatar" aria-hidden="true"></div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="orb" aria-label="Голосовой ассистент"></div>
+      <p class="caption">Мой ассистент</p>
+      <h1><span class="typing">Сегодня финансы идут по плану</span><span class="cursor">|</span></h1>
+    </section>
+
+    <nav class="tabs" aria-label="Период">
+      <button class="active" data-period="day">День</button>
+      <button data-period="week">Неделя</button>
+      <button data-period="month">Месяц</button>
+    </nav>
+
+    <section class="cards">
+      <article class="card expenses">
+        <h2>Расходы сегодня</h2>
+        <p class="value" id="expenses-value">1500 ₽</p>
+        <div class="chart"></div>
+        <ul id="expenses-items">
+          <li>Расходы сегодня</li>
+          <li>Расходы сегодня</li>
+          <li>Расходы сегодня</li>
+        </ul>
+      </article>
+
+      <div class="stack">
+        <article class="card">
+          <h2>Лимит дня</h2>
+          <p class="value" id="limit-value">1500 ₽</p>
+          <div class="line-progress"><span id="limit-bar"></span><i></i></div>
+        </article>
+
+        <article class="card">
+          <h2>Запас прочности</h2>
+          <p class="value" id="stability-value">300 дней</p>
+          <div class="ticks" id="stability-ticks" aria-hidden="true">
+            <span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span>
+            <span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span>
+            <span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="off"></span>
+            <span class="off"></span><span class="off"></span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
